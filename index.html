@@ -15,6 +15,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root { color-scheme: only light; }
+#bootLinks { position:absolute; left:0; right:0; bottom:calc(18px + env(safe-area-inset-bottom)); text-align:center; margin:0; font:700 14px system-ui,sans-serif; color:rgba(255,255,255,.85); z-index:2; }
+#bootLinks a { color:#fff; text-decoration:none; opacity:.9; }
 :root { --cs:56px; }
 * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
 html,body { margin:0; height:100%; overflow:hidden; font-family:'Fredoka','Arial Rounded MT Bold',system-ui,sans-serif; color:#fff; user-select:none; -webkit-user-select:none; touch-action:manipulation; background:#1c6fc0; }
@@ -614,6 +616,7 @@ html,body { margin:0; height:100%; overflow:hidden; font-family:'Fredoka','Arial
   <div id="bootBarWrap"><div id="bootBar"></div></div>
   <div id="bootTxt">Pinguïns wakker maken…</div>
   <button class="btn green" id="bootGo" style="display:none">Tik om te spelen</button>
+  <p id="bootLinks"><a href="penguins/" id="blBook">Pinguïnboek</a> · <a href="tips.html">Tips</a> · <a href="about.html" id="blAbout">Over ons</a></p>
 </div>
 
 <!-- HOME / MAP -->
@@ -2027,6 +2030,7 @@ $('gearBtn').onclick = () => { $('setUnlock').textContent = S.unlockAll ? Tr('Te
 $('setClose').onclick = () => $('setOv').classList.remove('on'); $('setX').onclick = () => $('setOv').classList.remove('on'); $('helpX').onclick = () => $('helpClose').click();
 $('setTut').textContent = Tr('🎓 Uitleg opnieuw bekijken', '🎓 Watch the tutorial again');
 $('lnkAbout').textContent = Tr('Over ons', 'About us');
+$('blBook').textContent = Tr('Pinguïnboek', 'Penguin Book'); $('blAbout').textContent = Tr('Over ons', 'About us');
 $('setTut').onclick = () => { $('setOv').classList.remove('on'); S.tut = false; save(); startLevel(1); };
 $('setUnlock').onclick = () => { S.unlockAll = !S.unlockAll; save(); $('setOv').classList.remove('on'); renderMap(); toast(S.unlockAll ? Tr('Alle 200 levels staan open!', 'All 200 levels are unlocked!') : Tr('Testmodus uit', 'Test mode off')); };
 $('setReset').onclick = () => { $('setOv').classList.remove('on'); ask({ title:Tr('Opnieuw beginnen?', 'Start over?'), text:Tr('Wil je helemaal opnieuw beginnen bij level 1?', 'Do you want to start over from level 1?'),

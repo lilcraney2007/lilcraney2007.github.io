@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Tips &amp; tricks – how to play Pingu Panic and get 3 stars</title>
+<meta name="description" content="How to play Pingu Panic: tips for 3 stars, and how every obstacle works – ice blocks, turntables, portals, chicks, fog, hunters and more.">
+<link rel="canonical" href="https://pingupanic.com/tips.html">
+<meta name="theme-color" content="#2a8fd8">
+<link rel="icon" href="icon-192.png">
+<style>*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1b2a44;background:#eef6fd;line-height:1.6}
+header{background:linear-gradient(180deg,#7fd8ff 0%,#4fb6f2 45%,#2a8fd8 100%);color:#fff;text-align:center;padding:24px 16px 28px;border-radius:0 0 28px 28px}
+header .logo{width:64px;height:64px;border-radius:18px;box-shadow:0 6px 18px rgba(0,40,90,.3)}
+header h1{margin:10px 0 2px;font-size:28px;line-height:1.2;text-shadow:0 2px 0 rgba(0,40,90,.25)}
+header p{margin:0;opacity:.95}
+nav{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:14px 0 0}
+nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.18);padding:6px 12px;border-radius:999px}
+nav a.on{background:#fff;color:#2a6fc0}
+main{max-width:760px;margin:0 auto;padding:6px 18px 60px}
+.lang{display:flex;justify-content:center;gap:8px;margin:18px 0 4px}
+.lang button{border:0;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px;background:#d6e7f7;color:#2a6fc0;cursor:pointer}
+.lang button.on{background:#2a8fd8;color:#fff}
+h2{font-size:21px;margin:28px 0 6px;color:#1c4f8f}
+h3{font-size:17px;margin:0 0 4px;color:#1c4f8f}
+a{color:#2a6fc0}
+.card{background:#fff;border-radius:18px;padding:16px 18px;margin:14px 0;box-shadow:0 3px 12px rgba(30,80,140,.08)}
+ul{padding-left:20px;margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.pcard{display:block;background:#fff;border-radius:16px;padding:10px;text-align:center;text-decoration:none;color:#1b2a44;box-shadow:0 3px 12px rgba(30,80,140,.08)}
+.pcard img{width:90px;height:90px}
+.pcard b{display:block;color:#1c4f8f;font-size:15px}
+.pcard small{color:#6a7f9c;font-style:italic}
+.hero{display:flex;flex-direction:column;gap:14px;align-items:center}
+.hero img{width:130px;height:130px;background:#fff;border-radius:24px;box-shadow:0 3px 12px rgba(30,80,140,.08)}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;font-size:15px}
+.facts dt{font-weight:700;color:#1c4f8f}.facts dd{margin:0}
+.tip{display:flex;gap:12px;align-items:flex-start}
+.tip .ic{font-size:26px;line-height:1;width:34px;text-align:center;flex:none}
+.play{display:block;text-align:center;margin:30px auto 0;max-width:280px;background:#2fbf5a;color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding:14px;border-radius:16px;box-shadow:0 5px 0 #1f9443}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:22px;font-weight:700}
+.post time{color:#6a7f9c;font-size:14px;font-weight:700}
+footer{text-align:center;font-size:13px;color:#6a7f9c;padding:0 18px 30px}
+[data-l]:not(.show){display:none!important}
+div[data-l].show{display:block}</style>
+</head><body>
+<header>
+  <a href="./"><img class="logo" src="icon-192.png" alt="Pingu Panic"></a>
+  <h1><span data-l="nl">Tips &amp; tricks</span><span data-l="en">Tips &amp; tricks</span></h1>
+  <p><span data-l="nl">Word een echte pinguïnredder</span><span data-l="en">Become a true penguin rescuer</span></p>
+  <nav><a href="./"><span data-l="nl">▶ Spelen</span><span data-l="en">▶ Play</span></a><a href="penguins/"><span data-l="nl">Pinguïnboek</span><span data-l="en">Penguin Book</span></a><a href="tips.html" class=on><span data-l="nl">Tips</span><span data-l="en">Tips</span></a><a href="devlog.html"><span data-l="nl">Devlog</span><span data-l="en">Devlog</span></a><a href="about.html"><span data-l="nl">Over ons</span><span data-l="en">About</span></a><a href="contact.html"><span data-l="nl">Contact</span><span data-l="en">Contact</span></a></nav>
+</header>
+<main>
+<div class="lang"><button id="bEn">English</button><button id="bNl">Nederlands</button></div>
+<div data-l="nl"><h2>De basis</h2><div class="card"><ul>
+<li><b>Kijk naar de snavel.</b> Een pinguïn glijdt altijd de kant op waar hij naar kijkt.</li>
+<li><b>Begin aan de rand.</b> Pinguïns aan de buitenkant hebben vaak een vrije weg. Elke pinguïn die weg is, maakt ruimte voor de rest.</li>
+<li><b>Werk van buiten naar binnen.</b> Zoek eerst de pinguïn die nu al vrij is, en kijk dan welke pinguïn daarna vrijkomt.</li>
+<li><b>Botsen kost een leven.</b> Na twee keer botsen licht de beste pinguïn op om je te helpen.</li>
+</ul></div>
+<h2>Zo haal je 3 sterren</h2><div class="card"><ul>
+<li>Speel zonder te botsen.</li>
+<li>In levels met een klok telt ook je snelheid. Kijk eerst rustig naar het bord en tik daarna in één vloeiende reeks.</li>
+<li>In 🧘 Puzzel-levels is er geen klok. Daar krijg je alleen 3 sterren zonder botsing.</li>
+<li>Sterren heb je nodig om nieuwe werelden te openen. Speel oude levels opnieuw om er meer te halen.</li>
+</ul></div>
+<h2>Speciale levels</h2><div class="card"><ul>
+<li><b>🆕 Oefenlevel:</b> het eerste level van een nieuwe wereld heeft geen klok, zodat je het nieuwe obstakel rustig kunt proberen.</li>
+<li><b>🧘 Puzzel-level:</b> geen tijdsdruk en geen verrassingen, wel een lastige puzzel.</li>
+<li><b>Baasgevechten:</b> een orka of zeeluipaard jaagt rond de schots. Hou in de gaten waar hij zwemt.</li>
+<li><b>Dagelijkse uitdaging:</b> elke dag een nieuw level met een eigen twist, zoals Orka-maandag of Vlugge vrijdag.</li>
+</ul></div></div><div data-l="en"><h2>The basics</h2><div class="card"><ul>
+<li><b>Watch the beak.</b> A penguin always slides the way it is facing.</li>
+<li><b>Start at the edges.</b> Penguins on the outside often have a clear path, and every penguin that leaves makes room for the rest.</li>
+<li><b>Work from the outside in.</b> Find a penguin that is free right now, then see who becomes free next.</li>
+<li><b>Bumping costs a life.</b> After two bumps, the best penguin lights up to help you.</li>
+</ul></div>
+<h2>How to get 3 stars</h2><div class="card"><ul>
+<li>Play without bumping.</li>
+<li>In timed levels your speed counts too. Study the board first, then tap in one smooth run.</li>
+<li>🧘 Puzzle levels have no clock – there you only get 3 stars without a single bump.</li>
+<li>You need stars to open new worlds. Replay old levels to earn more.</li>
+</ul></div>
+<h2>Special levels</h2><div class="card"><ul>
+<li><b>🆕 Practice level:</b> the first level of a new world has no clock, so you can try the new obstacle calmly.</li>
+<li><b>🧘 Puzzle level:</b> no time pressure and no surprises, just a tricky puzzle.</li>
+<li><b>Boss fights:</b> an orca or leopard seal hunts around the floe. Keep an eye on where it swims.</li>
+<li><b>Daily challenge:</b> a new level every day with its own twist, like Orca Monday or Fast Friday.</li>
+</ul></div></div><h2><span data-l="nl">Alle obstakels uitgelegd</span><span data-l="en">Every obstacle explained</span></h2><div class="card tip"><div class="ic">🧱</div><div><h3><span data-l="nl">IJsblok</span><span data-l="en">Ice block</span></h3><span data-l="nl">Staat vast op de schots. Pinguïns kunnen er niet doorheen en botsen ertegen.</span><span data-l="en">Stuck to the floe. Penguins can’t pass through and will bump into it.</span></div></div><div class="card tip"><div class="ic">💤</div><div><h3><span data-l="nl">Slaapkop</span><span data-l="en">Sleepyhead</span></h3><span data-l="nl">Tik één keer om hem wakker te maken en daarna nog een keer om hem te laten glijden. Maak hem pas wakker als zijn weg vrij is.</span><span data-l="en">Tap once to wake him, then again to slide. Only wake him when his path is clear.</span></div></div><div class="card tip"><div class="ic">🌀</div><div><h3><span data-l="nl">Draaischijf</span><span data-l="en">Turntable</span></h3><span data-l="nl">Een pinguïn die eroverheen glijdt, draait een kwartslag met de klok mee en glijdt die kant op verder. Kijk dus ook waar hij ná de draai uitkomt.</span><span data-l="en">A penguin sliding over it turns a quarter clockwise and keeps going that way – so check where he ends up after the turn.</span></div></div><div class="card tip"><div class="ic">🥶</div><div><h3><span data-l="nl">Bevroren pinguïn</span><span data-l="en">Frozen penguin</span></h3><span data-l="nl">Het getal laat zien hoeveel andere pinguïns eerst moeten ontsnappen. Daarna ontdooit hij vanzelf.</span><span data-l="en">The number shows how many other penguins must escape first. Then he thaws by himself.</span></div></div><div class="card tip"><div class="ic">❄</div><div><h3><span data-l="nl">Sneeuwhoop</span><span data-l="en">Snowdrift</span></h3><span data-l="nl">Staat in de weg, net als een ijsblok, maar breekt als een pinguïn ertegenaan botst. Dat kost wel een leven. Soms is dat de slimste zet!</span><span data-l="en">Blocks the way like an ice block, but breaks when a penguin bumps into it – costing a life. Sometimes that’s the smartest move!</span></div></div><div class="card tip"><div class="ic">💧</div><div><h3><span data-l="nl">Smeltend ijs</span><span data-l="en">Melting ice</span></h3><span data-l="nl">Het getal is het aantal zetten dat je nog hebt. Op 0 zakt de pinguïn erdoor. Red hem dus als eerste.</span><span data-l="en">The number shows how many moves are left. At 0 the penguin falls through – so save him first.</span></div></div><div class="card tip"><div class="ic">🕳</div><div><h3><span data-l="nl">Wak</span><span data-l="en">Hole</span></h3><span data-l="nl">Een pinguïn die in een wak glijdt, duikt erin en is meteen gered. Een handige kortere weg.</span><span data-l="en">A penguin that slides into a hole dives in and is saved straight away – a handy shortcut.</span></div></div><div class="card tip"><div class="ic">⚡</div><div><h3><span data-l="nl">Gebarsten ijs</span><span data-l="en">Cracked ice</span></h3><span data-l="nl">Glijdt er een pinguïn overheen, dan wordt het een wak. Daarna duikt elke pinguïn die erlangs komt erin.</span><span data-l="en">Once a penguin slides over it, it turns into a hole – and every penguin that passes afterwards dives in.</span></div></div><div class="card tip"><div class="ic">🐟</div><div><h3><span data-l="nl">Vis</span><span data-l="en">Fish</span></h3><span data-l="nl">Elke vis die een pinguïn onderweg pakt, levert 1 munt op. Pak je ze allemaal, dan krijg je 3 munten extra.</span><span data-l="en">Each fish a penguin grabs is worth 1 coin. Grab them all for 3 bonus coins.</span></div></div><div class="card tip"><div class="ic">➡</div><div><h3><span data-l="nl">Stroompijl</span><span data-l="en">Current arrow</span></h3><span data-l="nl">Een pinguïn op een pijl glijdt altijd de kant van de pijl op, waar hij ook vandaan komt.</span><span data-l="en">A penguin on an arrow always slides the way the arrow points, wherever he came from.</span></div></div><div class="card tip"><div class="ic">🐾</div><div><h3><span data-l="nl">Zeehond</span><span data-l="en">Seal</span></h3><span data-l="nl">Schuift heen en weer. Waar hij ligt, kan niemand langs. Wacht tot hij opzij is.</span><span data-l="en">Slides back and forth. Nobody can pass where it lies – wait until it moves aside.</span></div></div><div class="card tip"><div class="ic">🐣</div><div><h3><span data-l="nl">Kuiken</span><span data-l="en">Chick</span></h3><span data-l="nl">Een kuiken gaat nooit zonder mama. Red eerst de pinguïn met dezelfde sjaal en een ♥.</span><span data-l="en">A chick never leaves without mum. Save the penguin with the same scarf and a ♥ first.</span></div></div><div class="card tip"><div class="ic">🚪</div><div><h3><span data-l="nl">Poorten</span><span data-l="en">Portals</span></h3><span data-l="nl">Twee poorten in dezelfde kleur horen bij elkaar. Je gaat de ene in en komt uit de andere, en glijdt dan dezelfde kant op verder.</span><span data-l="en">Two portals of the same colour are linked: in one, out the other, still sliding the same way.</span></div></div><div class="card tip"><div class="ic">🐻</div><div><h3><span data-l="nl">IJsbeer</span><span data-l="en">Polar bear</span></h3><span data-l="nl">Loopt sneller dan een zeehond. Waar hij staat, kan niemand langs. Kies het goede moment.</span><span data-l="en">Moves faster than a seal. Nobody can pass where he stands – pick your moment.</span></div></div><div class="card tip"><div class="ic">🌫</div><div><h3><span data-l="nl">Mist</span><span data-l="en">Fog</span></h3><span data-l="nl">In de mist zie je niet welke kant een pinguïn op kijkt. Haal de buren weg, dan trekt de mist op.</span><span data-l="en">In the fog you can’t see which way a penguin faces. Clear its neighbours and the fog lifts.</span></div></div><div class="card tip"><div class="ic">☁</div><div><h3><span data-l="nl">Sneeuwwolk</span><span data-l="en">Snow cloud</span></h3><span data-l="nl">Pinguïns onder de wolk kun je niet zien of aantikken. Tik drie keer op de wolk om hem weg te blazen.</span><span data-l="en">You can’t see or tap penguins under the cloud. Tap it three times to blow it away.</span></div></div><div class="card tip"><div class="ic">🔄</div><div><h3><span data-l="nl">Draaiende schots</span><span data-l="en">Rotating floe</span></h3><span data-l="nl">Na elke 5 zetten draait de hele schots een kwartslag. Kijk na elke draai opnieuw wie er vrij is.</span><span data-l="en">Every 5 moves the whole floe turns a quarter. After each turn, check again who’s free.</span></div></div><div class="card tip"><div class="ic">🌙</div><div><h3><span data-l="nl">Nachtvorst</span><span data-l="en">Night frost</span></h3><span data-l="nl">Elke paar seconden bevriest er een pinguïn. Hij ontdooit weer als er een andere pinguïn ontsnapt. Snelheid is alles!</span><span data-l="en">Every few seconds a penguin freezes; it thaws when another penguin escapes. Speed is everything!</span></div></div><div class="card tip"><div class="ic">🐋</div><div><h3><span data-l="nl">Jagers</span><span data-l="en">Hunters</span></h3><span data-l="nl">Orka’s en zeeluipaarden zwemmen langs de schots. Laat een pinguïn nooit het water in glijden op de plek waar een jager zwemt. Kijk eerst waar hij is!</span><span data-l="en">Orcas and leopard seals patrol the floe. Never slide a penguin into the water where a hunter is swimming – check where it is first!</span></div></div><a class="play" href="./"><span data-l="nl">▶ Speel Pingu Panic</span><span data-l="en">▶ Play Pingu Panic</span></a>
+</main>
+<footer>© 2026 Games with Lil · <a href="privacy.html">Privacy</a> · <a href="mailto:pingupanic0@gmail.com">pingupanic0@gmail.com</a></footer>
+<script>
+(function(){
+  var l='en';
+  try{var s=JSON.parse(localStorage.getItem('pinguin-paniek-v1')||'{}');if(s.lang)l=s.lang;else if((navigator.language||'').slice(0,2)==='nl')l='nl';}catch(e){}
+  function set(x){document.documentElement.lang=x;
+    document.querySelectorAll('[data-l]').forEach(function(e){e.classList.toggle('show',e.getAttribute('data-l')===x)});
+    var a=document.getElementById('bEn'),b=document.getElementById('bNl');if(a){a.classList.toggle('on',x==='en');b.classList.toggle('on',x==='nl');}}
+  var a=document.getElementById('bEn'),b=document.getElementById('bNl');
+  if(a){a.onclick=function(){set('en')};b.onclick=function(){set('nl')};}
+  set(l==='nl'?'nl':'en');
+})();
+</script>
+</body></html>

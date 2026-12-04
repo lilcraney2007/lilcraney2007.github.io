@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Devlog – updates and news | Pingu Panic</title>
+<meta name="description" content="What’s new in Pingu Panic: updates, fixes and behind-the-scenes news from Games with Lil.">
+<link rel="canonical" href="https://pingupanic.com/devlog.html">
+<meta name="theme-color" content="#2a8fd8">
+<link rel="icon" href="icon-192.png">
+<style>*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1b2a44;background:#eef6fd;line-height:1.6}
+header{background:linear-gradient(180deg,#7fd8ff 0%,#4fb6f2 45%,#2a8fd8 100%);color:#fff;text-align:center;padding:24px 16px 28px;border-radius:0 0 28px 28px}
+header .logo{width:64px;height:64px;border-radius:18px;box-shadow:0 6px 18px rgba(0,40,90,.3)}
+header h1{margin:10px 0 2px;font-size:28px;line-height:1.2;text-shadow:0 2px 0 rgba(0,40,90,.25)}
+header p{margin:0;opacity:.95}
+nav{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:14px 0 0}
+nav a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.18);padding:6px 12px;border-radius:999px}
+nav a.on{background:#fff;color:#2a6fc0}
+main{max-width:760px;margin:0 auto;padding:6px 18px 60px}
+.lang{display:flex;justify-content:center;gap:8px;margin:18px 0 4px}
+.lang button{border:0;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px;background:#d6e7f7;color:#2a6fc0;cursor:pointer}
+.lang button.on{background:#2a8fd8;color:#fff}
+h2{font-size:21px;margin:28px 0 6px;color:#1c4f8f}
+h3{font-size:17px;margin:0 0 4px;color:#1c4f8f}
+a{color:#2a6fc0}
+.card{background:#fff;border-radius:18px;padding:16px 18px;margin:14px 0;box-shadow:0 3px 12px rgba(30,80,140,.08)}
+ul{padding-left:20px;margin:6px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.pcard{display:block;background:#fff;border-radius:16px;padding:10px;text-align:center;text-decoration:none;color:#1b2a44;box-shadow:0 3px 12px rgba(30,80,140,.08)}
+.pcard img{width:90px;height:90px}
+.pcard b{display:block;color:#1c4f8f;font-size:15px}
+.pcard small{color:#6a7f9c;font-style:italic}
+.hero{display:flex;flex-direction:column;gap:14px;align-items:center}
+.hero img{width:130px;height:130px;background:#fff;border-radius:24px;box-shadow:0 3px 12px rgba(30,80,140,.08)}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;font-size:15px}
+.facts dt{font-weight:700;color:#1c4f8f}.facts dd{margin:0}
+.tip{display:flex;gap:12px;align-items:flex-start}
+.tip .ic{font-size:26px;line-height:1;width:34px;text-align:center;flex:none}
+.play{display:block;text-align:center;margin:30px auto 0;max-width:280px;background:#2fbf5a;color:#fff;font-weight:800;font-size:18px;text-decoration:none;padding:14px;border-radius:16px;box-shadow:0 5px 0 #1f9443}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:22px;font-weight:700}
+.post time{color:#6a7f9c;font-size:14px;font-weight:700}
+footer{text-align:center;font-size:13px;color:#6a7f9c;padding:0 18px 30px}
+[data-l]:not(.show){display:none!important}
+div[data-l].show{display:block}</style>
+</head><body>
+<header>
+  <a href="./"><img class="logo" src="icon-192.png" alt="Pingu Panic"></a>
+  <h1>Devlog</h1>
+  <p><span data-l="nl">Nieuws en updates van Games with Lil</span><span data-l="en">News and updates from Games with Lil</span></p>
+  <nav><a href="./"><span data-l="nl">▶ Spelen</span><span data-l="en">▶ Play</span></a><a href="penguins/"><span data-l="nl">Pinguïnboek</span><span data-l="en">Penguin Book</span></a><a href="tips.html"><span data-l="nl">Tips</span><span data-l="en">Tips</span></a><a href="devlog.html" class=on><span data-l="nl">Devlog</span><span data-l="en">Devlog</span></a><a href="about.html"><span data-l="nl">Over ons</span><span data-l="en">About</span></a><a href="contact.html"><span data-l="nl">Contact</span><span data-l="en">Contact</span></a></nav>
+</header>
+<main>
+<div class="lang"><button id="bEn">English</button><button id="bNl">Nederlands</button></div>
+<div class="card post"><time datetime="2026-12-04">2026-12-04</time><h3><span data-l="nl">Pinguïnboek en tips op de site</span><span data-l="en">Penguin Book and tips on the website</span></h3><span data-l="nl">De website heeft nu een Pinguïnboek met een pagina over elke echte pinguïnsoort uit de game, en een tipspagina die uitlegt hoe elk obstakel werkt.</span><span data-l="en">The website now has a Penguin Book with a page about every real penguin species in the game, plus a tips page explaining how every obstacle works.</span></div><div class="card post"><time datetime="2026-12-02">2026-12-02</time><h3><span data-l="nl">Drie bugs opgelost</span><span data-l="en">Three bugs fixed</span></h3><span data-l="nl">Op sommige Android-telefoons maakte de donkere modus van Chrome de game donker en dof. Dat gebeurt nu niet meer. Ook kon je na een gewonnen level soms even niet verder, en kwam er af en toe een vreemde "wereld op slot"-melding midden in een level. Allebei opgelost.</span><span data-l="en">On some Android phones, Chrome’s dark mode made the game look dark and dull – that no longer happens. We also fixed a delay after winning a level, and a strange "world locked" message that sometimes popped up mid-level.</span></div><div class="card post"><time datetime="2026-11-20">2026-11-20</time><h3><span data-l="nl">Over ons- en contactpagina</span><span data-l="en">About and contact pages</span></h3><span data-l="nl">Je vindt nu in Instellingen links naar Over ons, Contact en Privacy. Heb je een idee of een bug gevonden? Mail ons gerust.</span><span data-l="en">Settings now link to About, Contact and Privacy. Got an idea or found a bug? Feel free to email us.</span></div><div class="card post"><time datetime="2026-11-17">2026-11-17</time><h3><span data-l="nl">Pingu Panic heeft een eigen domein</span><span data-l="en">Pingu Panic gets its own domain</span></h3><span data-l="nl">De game staat nu op pingupanic.com, met een beveiligde verbinding. Je kunt hem in Chrome ook op je startscherm zetten en offline spelen.</span><span data-l="en">The game now lives at pingupanic.com, with a secure connection. You can add it to your home screen in Chrome and play offline.</span></div><div class="card post"><time datetime="2026-11-13">2026-11-13</time><h3><span data-l="nl">Tutorial, hulp en nieuwe spelers</span><span data-l="en">Tutorial, help and new players</span></h3><span data-l="nl">Nieuwe spelers krijgen in level 1 een korte uitleg die je kunt overslaan. Na twee keer botsen licht de beste pinguïn op. Bij "Wat is wat?" zie je welke obstakels je al hebt ontdekt. En de draaiende schots reageert nu veel beter op je tikken.</span><span data-l="en">New players get a short, skippable tutorial in level 1. After two bumps, the best penguin lights up. "What’s what?" shows which obstacles you’ve discovered. And the rotating floe now responds much better to taps.</span></div>
+</main>
+<footer>© 2026 Games with Lil · <a href="privacy.html">Privacy</a> · <a href="mailto:pingupanic0@gmail.com">pingupanic0@gmail.com</a></footer>
+<script>
+(function(){
+  var l='en';
+  try{var s=JSON.parse(localStorage.getItem('pinguin-paniek-v1')||'{}');if(s.lang)l=s.lang;else if((navigator.language||'').slice(0,2)==='nl')l='nl';}catch(e){}
+  function set(x){document.documentElement.lang=x;
+    document.querySelectorAll('[data-l]').forEach(function(e){e.classList.toggle('show',e.getAttribute('data-l')===x)});
+    var a=document.getElementById('bEn'),b=document.getElementById('bNl');if(a){a.classList.toggle('on',x==='en');b.classList.toggle('on',x==='nl');}}
+  var a=document.getElementById('bEn'),b=document.getElementById('bNl');
+  if(a){a.onclick=function(){set('en')};b.onclick=function(){set('nl')};}
+  set(l==='nl'?'nl':'en');
+})();
+</script>
+</body></html>
